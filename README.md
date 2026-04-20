@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Rofhiwa<br><br>doing Data Science <br>skills are SQL, ETL/ELT,Data analysis 
+I am Rofhiwa<br><br>doing Data Science <br>     skills are SQL, ETL/ELT,Data analysis 
 
 
 
