@@ -1,17 +1,38 @@
-# 💫 About Me:
-I am Rofhiwa<br><br>doing Data Science <br>     skills are SQL, ETL/ELT,Data analysis 
+# 👋 Hi, I'm Rofhiwa Dagada
 
+I am a passionate and motivated Data Science enthusiast with a strong
+interest in turning data into meaningful insights. I enjoy working with
+data to solve real-world problems, uncover trends, and support
+data-driven decision-making.
 
+## 💡 About Me
 
-# 💻 Tech Stack:
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+-    I specialize in data analysis, data cleaning, and visualization\
+-    Interested in Machine Learning and predictive modeling\
+-    Skilled in SQL, Python, and Databricks\
+-    I enjoy building dashboards and extracting business insights from
+    data\
+-    Continuously learning and improving my data science skills
 
+## 🛠️ Tools & Technologies
 
+-   Python (Pandas, NumPy, Matplotlib)
+-   SQL (Databricks, MySQL)
+-   Power BI / Excel
+-   Git & GitHub
 
----
-[![](https://visitcount.itsvg.in/api?id=RofhiwaDagada&icon=0&color=0)](https://visitcount.itsvg.in)
+## 📂 What You'll Find Here
 
-## 🌐 Socials:
- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/rofhiwa-dagada) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dagadarofhiwa@gmail.com) 
+-   Data analysis projects\
+-   SQL queries and practice exercises\
+-   Machine learning experiments\
+-   Dashboard and reporting projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 📫 Let's Connect
+
+📧 Email: dagadarofhiwa@gmail.com
+🔗 LinkedIn:( www.linkedin.com/in/rofhiwa-dagada)
+
+-   Open to internships, entry-level roles, and collaboration
+    opportunities
+    
