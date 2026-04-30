@@ -33,6 +33,8 @@ data-driven decision-making.
 📧 Email: dagadarofhiwa@gmail.com
 🔗 LinkedIn:( www.linkedin.com/in/rofhiwa-dagada)
 
+🔗 Portfolio:(https://rofhiwa-dagada-analyst.lovable.app)
+
 -   Open to internships, entry-level roles, and collaboration
     opportunities
     
